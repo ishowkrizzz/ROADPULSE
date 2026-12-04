@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Asphalt Road Background Gradient -->
+    <linearGradient id="roadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2430"/>
+      <stop offset="50%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#0f131a"/>
+    </linearGradient>
+
+    <!-- Deep Crater Cavity Gradient -->
+    <radialGradient id="craterGrad" cx="45%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#05070a"/>
+      <stop offset="55%" stop-color="#0a0d14"/>
+      <stop offset="85%" stop-color="#1c222c"/>
+      <stop offset="100%" stop-color="#333d4d"/>
+    </radialGradient>
+
+    <!-- Pothole Rim Shadow -->
+    <linearGradient id="rimShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Subtle Road Grit Pattern -->
+    <pattern id="roadGrit" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.8" fill="#ffffff" fill-opacity="0.08"/>
+      <circle cx="15" cy="8" r="1.1" fill="#000000" fill-opacity="0.25"/>
+      <circle cx="8" cy="16" r="0.9" fill="#ffffff" fill-opacity="0.06"/>
+      <circle cx="17" cy="18" r="0.7" fill="#000000" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Road Surface -->
+  <rect width="800" height="500" fill="url(#roadGrad)"/>
+  <rect width="800" height="500" fill="url(#roadGrit)"/>
+
+  <!-- Perspective Lane Markings (White Dashed Line) -->
+  <line x1="400" y1="0" x2="400" y2="140" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="12" stroke-dasharray="35 30"/>
+  <line x1="400" y1="360" x2="400" y2="500" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="12" stroke-dasharray="35 30"/>
+
+  <!-- Left Road Edge Line (Yellow) -->
+  <line x1="90" y1="0" x2="90" y2="500" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="6"/>
+
+  <!-- Outer Disrupted Asphalt Fractures -->
+  <path d="M 230,220 L 280,205 L 340,215 L 420,185 L 490,200 L 550,190 L 590,230 L 580,280 L 540,320 L 480,310 L 410,340 L 320,335 L 260,290 Z" fill="#181f2a" stroke="#2c3646" stroke-width="4"/>
+  
+  <!-- Radiating Cracks (Alligator / Structural failure) -->
+  <path d="M 230,220 L 170,200 M 170,200 L 140,215 M 170,200 L 150,170" stroke="#0a0e14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 420,185 L 440,130 M 440,130 L 480,110" stroke="#0a0e14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 590,230 L 650,220 M 650,220 L 690,235" stroke="#0a0e14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 480,310 L 520,380 M 520,380 L 550,420" stroke="#0a0e14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 260,290 L 210,330 M 210,330 L 180,360" stroke="#0a0e14" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Inner Pothole Cavity Depression -->
+  <path d="M 270,240 Q 320,210 380,225 T 480,215 Q 540,235 530,270 T 470,315 Q 390,325 330,305 T 270,240 Z" fill="url(#craterGrad)" stroke="#475569" stroke-width="2"/>
+
+  <!-- Jagged Deep Substrate Bed (Exposed Aggregate Stone) -->
+  <ellipse cx="400" cy="270" rx="90" ry="35" fill="#040608"/>
+  <circle cx="370" cy="265" r="7" fill="#64748b" opacity="0.7"/>
+  <circle cx="430" cy="275" r="9" fill="#475569" opacity="0.6"/>
+  <circle cx="400" cy="285" r="6" fill="#334155" opacity="0.8"/>
+  <circle cx="340" cy="270" r="5" fill="#64748b" opacity="0.5"/>
+  <circle cx="445" cy="260" r="6" fill="#475569" opacity="0.7"/>
+
+  <!-- Warning Badge Indicator (Top Right) -->
+  <g transform="translate(620, 30)">
+    <rect width="150" height="42" rx="10" fill="#0b1120" stroke="#ef4444" stroke-width="2" opacity="0.95"/>
+    <circle cx="24" cy="21" r="7" fill="#ef4444"/>
+    <text x="42" y="26" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">CRITICAL POTHOLE</text>
+  </g>
+
+  <!-- Depth Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="180" height="40" rx="8" fill="#0b1120" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#14b8a6">DEPTH: ~14cm (Severe)</text>
+  </g>
+</svg>
+

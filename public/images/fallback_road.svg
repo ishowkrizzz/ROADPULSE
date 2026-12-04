@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fallbackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#fallbackGrad)"/>
+
+  <!-- Road Lines -->
+  <line x1="400" y1="0" x2="400" y2="500" stroke="#f8fafc" stroke-opacity="0.3" stroke-width="12" stroke-dasharray="35 30"/>
+
+  <!-- Center Warning Shield Outline -->
+  <g transform="translate(360, 210)">
+    <polygon points="40,10 75,70 5,70" fill="#f59e0b" opacity="0.9"/>
+    <text x="40" y="58" font-family="Inter, sans-serif" font-size="28" font-weight="900" fill="#000000" text-anchor="middle">!</text>
+  </g>
+
+  <text x="400" y="320" font-family="Inter, sans-serif" font-size="16" font-weight="bold" fill="#94a3b8" text-anchor="middle">RoadPulse INFRASTRUCTURE RECORD</text>
+  <text x="400" y="345" font-family="Inter, monospace" font-size="12" fill="#64748b" text-anchor="middle">Verified Civic Evidence Snapshot</text>
+</svg>
+
+

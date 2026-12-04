@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="paveBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sidewalk Pavement Background -->
+  <rect width="800" height="500" fill="url(#paveBase)"/>
+
+  <!-- Concrete Paver Tile Grid Lines -->
+  <g stroke="#0f172a" stroke-width="4">
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+
+  <!-- Open Dangerous Storm Gutter Cavity (Slab Missing!) -->
+  <rect x="290" y="210" width="220" height="180" rx="4" fill="#030712" stroke="#ef4444" stroke-width="3"/>
+
+  <!-- Exposed Rusty Rebar &amp; Dark Underground Drain Depth -->
+  <line x1="310" y1="240" x2="490" y2="360" stroke="#78350f" stroke-width="4"/>
+  <line x1="480" y1="230" x2="330" y2="370" stroke="#78350f" stroke-width="4"/>
+
+  <!-- Broken Concrete Debris Fragments Around Opening -->
+  <polygon points="260,200 290,195 285,220" fill="#64748b" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="520,205 550,225 515,235" fill="#64748b" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="275,370 305,395 260,400" fill="#64748b" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="515,380 545,370 535,410" fill="#64748b" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- Pedestrian Warning Tag -->
+  <g transform="translate(530, 30)">
+    <rect width="240" height="42" rx="10" fill="#0b1120" stroke="#a855f7" stroke-width="2" opacity="0.95"/>
+    <circle cx="24" cy="21" r="7" fill="#a855f7"/>
+    <text x="42" y="26" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">OPEN DRAINAGE SLAB</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="220" height="40" rx="8" fill="#0b1120" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#a855f7">SIDEWALK HAZARD (4FT)</text>
+  </g>
+</svg>
+

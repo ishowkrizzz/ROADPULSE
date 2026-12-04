@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Night Sky Gradient -->
+    <linearGradient id="nightSky2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+
+    <!-- Bright Warm White LED Illumination Cone -->
+    <radialGradient id="ledGlow" cx="50%" cy="10%" r="90%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#fde047" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Night Background -->
+  <rect width="800" height="500" fill="url(#nightSky2)"/>
+
+  <!-- Roadway -->
+  <polygon points="0,500 800,500 660,240 140,240" fill="#1e293b"/>
+
+  <!-- White Dashed Centerline brightly illuminated -->
+  <polygon points="392,240 408,240 416,500 384,500" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Brilliant LED Illumination Light Cone on Road -->
+  <path d="M 440,105 L 100,500 L 780,500 Z" fill="url(#ledGlow)"/>
+
+  <!-- Streetlight Pole & Fixture (Repaired & Glowing) -->
+  <g>
+    <!-- Mast Pole -->
+    <line x1="560" y1="105" x2="560" y2="440" stroke="#64748b" stroke-width="9" stroke-linecap="round"/>
+    <rect x="548" y="420" width="24" height="30" rx="3" fill="#334155"/>
+
+    <!-- Curved Arm -->
+    <path d="M 560,150 Q 560,95 490,100 L 440,105" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Modern LED Head Luminaire -->
+    <path d="M 420,100 L 460,103 L 452,118 L 428,116 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+
+    <!-- Glowing Bulb Core -->
+    <ellipse cx="440" cy="118" rx="14" ry="7" fill="#ffffff" filter="drop-shadow(0 0 15px #fef08a)"/>
+  </g>
+
+  <!-- Green Verification Stamp Badge -->
+  <g transform="translate(520, 30)">
+    <rect width="250" height="46" rx="12" fill="#0b1120" stroke="#10b981" stroke-width="2" opacity="0.95"/>
+    <circle cx="26" cy="23" r="10" fill="#10b981"/>
+    <path d="M 21,23 L 25,27 L 31,19" fill="none" stroke="#064e3b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="28" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#34d399">LIGHT RESTORED &amp; CLOSED</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="240" height="40" rx="8" fill="#0b1120" stroke="#10b981" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#34d399">100% ILLUMINATION RESTORED</text>
+  </g>
+</svg>
+

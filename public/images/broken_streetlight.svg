@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Dark Night Corridor Ambient Gradient -->
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="60%" stop-color="#0a101d"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Faint Distant Working Light (Contrasting with Dark Spot) -->
+    <radialGradient id="distantGlow" cx="15%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Night Sky &amp; Road Base -->
+  <rect width="800" height="500" fill="url(#nightSky)"/>
+
+  <!-- Road Surface Layer -->
+  <polygon points="0,500 800,500 650,260 150,260" fill="#0b1120"/>
+
+  <!-- Road Center Dashed Line in Night Shadows -->
+  <polygon points="394,260 406,260 412,500 388,500" fill="#334155" opacity="0.4"/>
+
+  <!-- Distant Illuminated Pole on Far Left -->
+  <rect width="800" height="500" fill="url(#distantGlow)"/>
+  <line x1="120" y1="180" x2="120" y2="350" stroke="#475569" stroke-width="5"/>
+  <ellipse cx="120" cy="180" rx="14" ry="7" fill="#fbbf24" filter="drop-shadow(0 0 10px #f59e0b)"/>
+
+  <!-- Main Broken Streetlight Pole (Foreground Right) -->
+  <g>
+    <!-- Steel Mast Base & Pole -->
+    <line x1="560" y1="110" x2="560" y2="440" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+    <rect x="548" y="420" width="24" height="30" rx="3" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+
+    <!-- Curved Mast Arm Arching over Roadway -->
+    <path d="M 560,160 Q 560,90 490,95 L 450,100" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Defective Luminaire Fixture -->
+    <path d="M 430,96 L 460,98 L 455,115 L 435,113 Z" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+
+    <!-- Broken Red Fault Indicator Spark -->
+    <circle cx="445" cy="116" r="4" fill="#ef4444"/>
+    <path d="M 445,120 L 441,132 L 447,135 L 443,148" stroke="#ef4444" stroke-width="2.5" fill="none" opacity="0.9"/>
+  </g>
+
+  <!-- Dark Hazard Cone Radius (Blackout Region) -->
+  <ellipse cx="440" cy="380" rx="180" ry="60" fill="#030712" opacity="0.75" stroke="#ef4444" stroke-dasharray="8 6" stroke-width="1.5"/>
+
+  <!-- Broken Streetlight Warning Badge -->
+  <g transform="translate(540, 30)">
+    <rect width="230" height="42" rx="10" fill="#0b1120" stroke="#f59e0b" stroke-width="2" opacity="0.95"/>
+    <circle cx="24" cy="21" r="7" fill="#f59e0b"/>
+    <text x="42" y="26" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">UNLIT CORRIDOR 120m</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="240" height="40" rx="8" fill="#0b1120" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#f59e0b">BLACKOUT FAULT DETECTED</text>
+  </g>
+</svg>
+

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Surrounding Road -->
+    <linearGradient id="oldAsphalt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#243042"/>
+      <stop offset="100%" stop-color="#182232"/>
+    </linearGradient>
+
+    <!-- Fresh Dark Bitumen Patch -->
+    <linearGradient id="freshPatch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e14"/>
+      <stop offset="50%" stop-color="#101720"/>
+      <stop offset="100%" stop-color="#070a0f"/>
+    </linearGradient>
+
+    <filter id="patchGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Old Road Surface -->
+  <rect width="800" height="500" fill="url(#oldAsphalt)"/>
+
+  <!-- Center Line Markings -->
+  <line x1="400" y1="0" x2="400" y2="130" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-dasharray="35 30"/>
+  <line x1="400" y1="370" x2="400" y2="500" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-dasharray="35 30"/>
+
+  <!-- Rectangular Fresh Bitumen Inlay Patch (Smooth Steamroller Finish) -->
+  <rect x="220" y="160" width="360" height="200" rx="8" fill="url(#freshPatch)" stroke="#0284c7" stroke-width="2" stroke-opacity="0.4" filter="url(#patchGlow)"/>
+
+  <!-- Crisp Fresh White Marking Across the Resurfaced Patch -->
+  <line x1="400" y1="160" x2="400" y2="360" stroke="#ffffff" stroke-width="12" stroke-dasharray="35 30"/>
+
+  <!-- Bitumen Roller Texture Lines (Fine Leveling) -->
+  <line x1="230" y1="200" x2="570" y2="200" stroke="#ffffff" stroke-opacity="0.04" stroke-width="2"/>
+  <line x1="230" y1="240" x2="570" y2="240" stroke="#ffffff" stroke-opacity="0.04" stroke-width="2"/>
+  <line x1="230" y1="280" x2="570" y2="280" stroke="#ffffff" stroke-opacity="0.04" stroke-width="2"/>
+  <line x1="230" y1="320" x2="570" y2="320" stroke="#ffffff" stroke-opacity="0.04" stroke-width="2"/>
+
+  <!-- Bituminous Joint Sealing Tape Border -->
+  <rect x="216" y="156" width="368" height="208" rx="10" fill="none" stroke="#000000" stroke-width="4" opacity="0.8"/>
+
+  <!-- Verification Stamp Badge (Top Right) -->
+  <g transform="translate(520, 30)">
+    <rect width="250" height="46" rx="12" fill="#0b1120" stroke="#10b981" stroke-width="2" opacity="0.95"/>
+    <circle cx="26" cy="23" r="10" fill="#10b981"/>
+    <!-- Checkmark icon -->
+    <path d="M 21,23 L 25,27 L 31,19" fill="none" stroke="#064e3b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="28" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#34d399">REPAIRED &amp; VERIFIED</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="250" height="40" rx="8" fill="#0b1120" stroke="#10b981" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#34d399">HOT-MIX BITUMEN (CLOSED)</text>
+  </g>
+</svg>
+

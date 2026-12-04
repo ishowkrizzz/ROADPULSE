@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roadBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+
+    <!-- Depressed/Sinking Road Gradient -->
+    <radialGradient id="subsidenceGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="70%" stop-color="#171f2c"/>
+      <stop offset="100%" stop-color="#243042"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background Road -->
+  <rect width="800" height="500" fill="url(#roadBase)"/>
+
+  <!-- Center Lane White Markings (Distorted by subsidence) -->
+  <path d="M 400,0 L 400,120 M 396,160 L 388,240 M 382,280 L 395,360 M 400,400 L 400,500" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-dasharray="35 30"/>
+
+  <!-- Subsided / Sunken Road Depression Zone -->
+  <ellipse cx="400" cy="270" rx="280" ry="120" fill="url(#subsidenceGrad)" stroke="#374151" stroke-width="2"/>
+
+  <!-- Alligator Cracking Network (Interconnected Polygonal Asphalt Fractures) -->
+  <g stroke="#030712" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 240,240 L 280,220 L 320,235 L 300,270 L 250,265 Z"/>
+    <path d="M 280,220 L 340,200 L 380,215 L 320,235 Z"/>
+    <path d="M 320,235 L 380,215 L 420,245 L 360,260 Z"/>
+    <path d="M 380,215 L 450,205 L 490,230 L 420,245 Z"/>
+    <path d="M 490,230 L 550,210 L 580,240 L 520,260 Z"/>
+    <path d="M 300,270 L 360,260 L 340,310 L 280,300 Z"/>
+    <path d="M 360,260 L 420,245 L 440,290 L 390,315 M 390,315 L 340,310"/>
+    <path d="M 420,245 L 520,260 L 500,310 L 440,290 Z"/>
+    <path d="M 520,260 L 580,240 L 610,280 L 540,305 Z"/>
+    <path d="M 280,300 L 340,310 L 320,350 L 260,335 Z"/>
+    <path d="M 340,310 L 390,315 L 375,365 L 320,350 Z"/>
+    <path d="M 390,315 L 440,290 L 460,345 L 410,360 Z"/>
+    <path d="M 440,290 L 500,310 L 485,355 L 460,345 Z"/>
+  </g>
+
+  <!-- Heavy Lateral Asphalt Rupture Tears -->
+  <path d="M 120,280 Q 220,260 260,270 T 320,290" stroke="#000000" stroke-width="5" fill="none"/>
+  <path d="M 540,270 Q 620,250 710,290" stroke="#000000" stroke-width="5" fill="none"/>
+
+  <!-- Warning Badge Indicator (Top Right) -->
+  <g transform="translate(560, 30)">
+    <rect width="210" height="42" rx="10" fill="#0b1120" stroke="#f97316" stroke-width="2" opacity="0.95"/>
+    <circle cx="24" cy="21" r="7" fill="#f97316"/>
+    <text x="42" y="26" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">DAMAGED ROAD BED</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="240" height="40" rx="8" fill="#0b1120" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#f97316">ALLIGATOR FRACTURES (8.5m)</text>
+  </g>
+</svg>
+

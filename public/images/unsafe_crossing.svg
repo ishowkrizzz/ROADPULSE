@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roadCross" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Road Base -->
+  <rect width="800" height="500" fill="url(#roadCross)"/>
+
+  <!-- Severely Faded / Worn Down Zebra Stripes (Erased by Traffic) -->
+  <g fill="#f8fafc">
+    <!-- Stripe 1 (Partially visible) -->
+    <path d="M 120,80 L 170,80 L 155,420 L 105,420 Z" opacity="0.45"/>
+    <!-- Stripe 2 (Heavy wear/erased) -->
+    <path d="M 220,80 L 270,80 L 255,420 L 205,420 Z" opacity="0.2"/>
+    <!-- Stripe 3 (Completely broken in center) -->
+    <path d="M 320,80 L 370,80 L 365,180 L 315,180 Z" opacity="0.3"/>
+    <path d="M 360,340 L 355,420 L 305,420 L 310,340 Z" opacity="0.25"/>
+    <!-- Stripe 4 (Center wheel track erasure) -->
+    <path d="M 420,80 L 470,80 L 467,140 L 417,140 Z" opacity="0.2"/>
+    <path d="M 460,360 L 455,420 L 405,420 L 410,360 Z" opacity="0.2"/>
+    <!-- Stripe 5 (Faded) -->
+    <path d="M 520,80 L 570,80 L 555,420 L 505,420 Z" opacity="0.35"/>
+    <!-- Stripe 6 (Visible) -->
+    <path d="M 620,80 L 670,80 L 655,420 L 605,420 Z" opacity="0.5"/>
+  </g>
+
+  <!-- Speed Conflict Marks (Skid Markings) -->
+  <path d="M 280,240 Q 360,250 480,230" stroke="#000000" stroke-width="12" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 300,280 Q 380,290 500,270" stroke="#000000" stroke-width="12" opacity="0.6" stroke-linecap="round"/>
+
+  <!-- School Zone Warning Triangle Sign Outline (Left) -->
+  <g transform="translate(60, 40)">
+    <polygon points="50,15 90,85 10,85" fill="#f59e0b" stroke="#000000" stroke-width="3"/>
+    <text x="50" y="70" font-family="Inter, sans-serif" font-size="28" font-weight="900" fill="#000000" text-anchor="middle">!</text>
+  </g>
+
+  <!-- Crossing Warning Tag -->
+  <g transform="translate(530, 30)">
+    <rect width="240" height="42" rx="10" fill="#0b1120" stroke="#ec4899" stroke-width="2" opacity="0.95"/>
+    <circle cx="24" cy="21" r="7" fill="#ec4899"/>
+    <text x="42" y="26" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f8fafc">ERASED ZEBRA CROSSING</text>
+  </g>
+
+  <!-- Telemetry Tag (Bottom Left) -->
+  <g transform="translate(30, 430)">
+    <rect width="240" height="40" rx="8" fill="#0b1120" stroke="#334155" stroke-width="1.5" opacity="0.9"/>
+    <text x="15" y="25" font-family="Inter, monospace" font-size="13" font-weight="600" fill="#ec4899">SCHOOL PEDESTRIAN RISK</text>
+  </g>
+</svg>
+
